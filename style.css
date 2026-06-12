@@ -1,0 +1,79 @@
+/* 定義預設風格（淺色模式） */
+:root {
+    --bg-color: #f0f2f5;
+    --card-bg: #ffffff;
+    --text-color: #333333;
+    --primary-color: #4a90e2;
+    --btn-hover: #357abd;
+}
+
+/* 深色模式的樣式 */
+body.dark-mode {
+    --bg-color: #1a1a1a;
+    --card-bg: #2d2d2d;
+    --text-color: #ffffff;
+    --primary-color: #ff7675;
+    --btn-hover: #e84393;
+}
+
+body {
+    background-color: var(--bg-color);
+    color: var(--text-color);
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    height: 100vh;
+    margin: 0;
+    transition: background-color 0.3s, color 0.3s;
+}
+
+.card {
+    background-color: var(--card-bg);
+    padding: 30px;
+    border-radius: 15px;
+    box-shadow: 0 4px 15px rgba(0,0,0,0.1);
+    text-align: center;
+    width: 350px;
+}
+
+.avatar {
+    border-radius: 50%;
+    border: 3px solid var(--primary-color);
+}
+
+.links {
+    margin: 20px 0;
+}
+
+.link-btn {
+    display: block;
+    background-color: var(--primary-color);
+    color: white;
+    padding: 12px;
+    margin: 10px 0;
+    text-decoration: none;
+    border-radius: 25px;
+    font-weight: bold;
+    transition: background 0.2s;
+}
+
+.link-btn:hover {
+    background-color: var(--btn-hover);
+}
+
+.interactive-zone {
+    margin-top: 25px;
+    border-top: 1px solid #ccc;
+    padding-top: 15px;
+}
+
+button {
+    background: none;
+    border: 1px solid var(--text-color);
+    color: var(--text-color);
+    padding: 8px 15px;
+    border-radius: 5px;
+    cursor: pointer;
+    margin: 5px;
+}
